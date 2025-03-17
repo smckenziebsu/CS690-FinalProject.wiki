@@ -5,7 +5,7 @@ This page outlines the business requirements, use cases, and links to the relate
 ---
 
 ## 1. **Logging & Monitoring**  
-**Business Requirement:**  
+**Business Requirement (Nonfunctional):**  
 The system should provide logging and monitoring to ensure issues can be identified and addressed quickly.  
 
 **Use Case:**  
