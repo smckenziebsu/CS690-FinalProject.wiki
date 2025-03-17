@@ -19,7 +19,7 @@ The system should provide logging and monitoring to ensure issues can be identif
 ---
 
 ## 2. **Maintainability**  
-**Business Requirement:**  
+**Business Requirement (Nonfunctional):**  
 The system should be easy to maintain and update without causing major disruptions to existing functionality.  
 
 **Use Case:**  
@@ -33,7 +33,7 @@ The system should be easy to maintain and update without causing major disruptio
 ---
 
 ## 3. **Reliability & Availability**  
-**Business Requirement:**  
+**Business Requirement (Nonfunctional):**  
 The system must be highly reliable and always available for users.  
 
 **Use Case:**  
@@ -47,7 +47,7 @@ The system must be highly reliable and always available for users.
 ---
 
 ## 4. **Rewards System**  
-**Business Requirement:**  
+**Business Requirement (Functional):**  
 The system should provide users with rewards for achieving milestones and goals.  
 
 **Use Case:**  
