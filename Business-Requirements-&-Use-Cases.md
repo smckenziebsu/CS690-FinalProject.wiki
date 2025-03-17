@@ -61,7 +61,7 @@ The system should provide users with rewards for achieving milestones and goals.
 ---
 
 ## 5. **Multi-Goal Management**  
-**Business Requirement:**  
+**Business Requirement (Functional):**  
 The system should allow users to manage multiple goals simultaneously.  
 
 **Use Case:**  
@@ -75,7 +75,7 @@ The system should allow users to manage multiple goals simultaneously.
 ---
 
 ## 6. **Progress Tracking**  
-**Business Requirement:**  
+**Business Requirement (Functional):**  
 The system should track the user’s progress toward their goals.  
 
 **Use Case:**  
@@ -89,7 +89,7 @@ The system should track the user’s progress toward their goals.
 ---
 
 ## 7. **Goal Creation & Categorization**  
-**Business Requirement:**  
+**Business Requirement (Functional):**  
 The system should allow users to create and categorize their goals easily.  
 
 **Use Case:**  
