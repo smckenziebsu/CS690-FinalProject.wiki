@@ -1,6 +1,6 @@
 # Business Requirements & Use Cases
 
-This page outlines the business requirements, use cases, and links to the related issues for the CS690 Final Project. The application is designed to help users track and maange their goals. The goal of the application is to allow users to break down larger goals into smaller and managable tasks. The following is a high level overview of the buysiness requirements and use cases. 
+This page outlines the business requirements, use cases, and links to the related issues for the CS690 Final Project. The application is designed to help users track and manage their goals. The goal of the application is to allow users to break down large goals into smaller and manageable tasks. The following is a high level overview of the business requirements and use cases. 
 
 ---
 
