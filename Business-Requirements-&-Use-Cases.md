@@ -90,7 +90,7 @@ The system should track the user’s progress toward their goals.
 
 ## 7. **Goal Creation & Categorization**  
 **Business Requirement (Functional):**  
-The system should allow users to create and categorize their goals easily.  
+The system should allow users to create and categorize their goals easily and efficiently.  
 
 **Use Case:**  
 - **Actor:** User  
