@@ -100,3 +100,16 @@ The system should allow users to create and categorize their goals easily and ef
 **Related Issue:**  
 [Goal Creation & Categorization Issue #1](https://github.com/smckenziebsu/CS690-FinalProject/issues/1)
 
+---
+
+## 8. **Security & Privacy**  
+**Business Requirement (Functional):**  
+The system should allow users to create and categorize their goals easily and efficiently.  
+
+**Use Case:**  
+- **Actor:** User  
+- **Scenario:** As a user, I want to categorize my goals so that I can organize them and prioritize my tasks.  
+- **Outcome:** Goals can be created, categorized, and easily managed.  
+
+**Related Issue:**  
+[Goal Creation & Categorization Issue #1](https://github.com/smckenziebsu/CS690-FinalProject/issues/1)
