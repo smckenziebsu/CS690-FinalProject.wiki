@@ -2,7 +2,7 @@
 This page outlines the business requirements, use cases, and links to the related issues for the CS690 Final Project. The application is designed to help users track and manage their goals. The goal of the application is to allow users to break down large goals into smaller and manageable tasks. The following is a high level overview of the business requirements and use cases. Each requirement is broken down between nonfunctional and functional types, with appropriate links to each for additional details on priorities and types.
 
 ---
-## Scenario: A Day in the Life of Sofia
+#Scenario: A Day in the Life of Sofia
 
 **Morning**
 
