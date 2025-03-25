@@ -32,3 +32,20 @@ This diagram illustrates the process of maintaining and updating the application
 This diagram illustrates how the system ensures reliability and availability for users. It shows the system's response to user access requests and its ability to maintain uptime.
 
 ---
+
+### 4. Rewards System
+
+![Untitled (5)](https://github.com/user-attachments/assets/f57e4290-86f7-4359-bb55-fe0577b3e7e4)
+
+**Description:**
+This diagram illustrates how users earn rewards for completing milestones and goals.
+
+---
+
+### 5. Multi-Goal Management
+
+![Untitled (6)](https://github.com/user-attachments/assets/6948417b-4e51-4ee6-ace5-3d614d026281)
+
+**Description:**
+This diagram illustrates how users manage multiple goals simultaneously. It showse the steps involved in viewing, updating, and tracking progress across multiple goals.
+
