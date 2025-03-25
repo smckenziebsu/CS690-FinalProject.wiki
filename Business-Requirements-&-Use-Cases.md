@@ -123,3 +123,11 @@ The system should allow users to create and categorize their goals easily and ef
 
 **Related Issue:**  
 [Goal Creation & Categorization Issue #1](https://github.com/smckenziebsu/CS690-FinalProject/issues/1)
+
+---
+
+# UI Diagram
+
+![image](https://github.com/user-attachments/assets/415b4aed-9661-4cff-9cfc-7e04e6cb4d39)
+
+
