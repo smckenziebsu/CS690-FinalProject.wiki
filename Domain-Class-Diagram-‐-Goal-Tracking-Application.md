@@ -8,3 +8,16 @@ This page presents the domain class diagram for the application, visualized with
 
 ---
 
+## Class Descriptions
+
+**User**
+* Represents a user of the application.
+* **Attributes:**
+    * `Username` (string): Username of the user.
+
+**Goal**
+* Represents a user's goal.
+* **Attributes:**
+    * `Title` (string): Title of the goal.
+    * `Progress` (float): Current progress of the goal.
+    * `Status` (string): Current status of the goal.
