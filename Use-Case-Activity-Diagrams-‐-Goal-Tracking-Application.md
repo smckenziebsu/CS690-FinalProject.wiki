@@ -47,5 +47,5 @@ This diagram illustrates how users earn rewards for completing milestones and go
 ![Untitled (6)](https://github.com/user-attachments/assets/6948417b-4e51-4ee6-ace5-3d614d026281)
 
 **Description:**
-This diagram illustrates how users manage multiple goals simultaneously. It showse the steps involved in viewing, updating, and tracking progress across multiple goals.
+This diagram illustrates how users manage multiple goals simultaneously. It shows the steps involved in viewing, updating, and tracking progress across multiple goals.
 
