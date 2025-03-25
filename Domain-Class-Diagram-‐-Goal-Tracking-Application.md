@@ -21,3 +21,23 @@ This page presents the domain class diagram for the application, visualized with
     * `Title` (string): Title of the goal.
     * `Progress` (float): Current progress of the goal.
     * `Status` (string): Current status of the goal.
+
+**Task**
+* Represents a task associated with a goal.
+* **Attributes:**
+    * `Title` (string): Title of the task.
+    * `Progress` (float): Curent progress of the task.
+    * `Status` (string): Current status of the task.
+
+**Points**
+* Represents the points earned by a user for completing tasks.
+* **Attributes:**
+    * `Amount` (int): Number of points earned.
+    * `Description` (string): Description of the points earned.
+
+**Reward**
+* Represents a reward that can be redeemed with points.
+* **Attributes:**
+    * `Title` (string): Title of the reward.
+    * `Description` (string): Description of the reward.
+
