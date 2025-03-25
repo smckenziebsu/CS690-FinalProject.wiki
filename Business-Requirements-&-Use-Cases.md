@@ -126,8 +126,25 @@ The system should allow users to create and categorize their goals easily and ef
 
 ---
 
+# Constraints
+
+## Development Constraints
+
+* **Technology Stack:** The application must be developed using .NET version 8.
+* **User Interface:** The application's user interface must be a console application.
+
+---
+
+## Notes
+
+* **.NET 8:** This constraint is set to ensure the application leverages the latest features and improvements provided by the .NET platform. It also helps in maintaining consistency with current development standards and best practices.
+* **Console UI:** This constraint is set to simplify the initial development and focus on the core functionality of the goal tracking application. A console interface allows for rapid prototyping and testing of the application's logic without the complexities of a graphical user interface. This approach is suitable for the initial phase of the project, where the emphasis is on the application's functionality rather than its visual presentation.
+
+
 # UI Diagram
 
 ![image](https://github.com/user-attachments/assets/415b4aed-9661-4cff-9cfc-7e04e6cb4d39)
+
+---
 
 
