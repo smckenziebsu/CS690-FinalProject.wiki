@@ -49,3 +49,24 @@ This diagram illustrates how users earn rewards for completing milestones and go
 **Description:**
 This diagram illustrates how users manage multiple goals simultaneously. It shows the steps involved in viewing, updating, and tracking progress across multiple goals.
 
+---
+
+### 6. Progress Tracking
+
+![Untitled (7)](https://github.com/user-attachments/assets/c7d646f8-3583-482a-b372-3d4e646afced)
+
+**Description:**
+This diagram illustrates how the system tracks user progress toward their goals. It shows the process of updating and displaying progress.
+
+---
+
+### 7. Goal Creation & Categorization
+
+![Untitled (8)](https://github.com/user-attachments/assets/ae548dc7-1eb1-4b85-b79c-46dc6ba95150)
+
+**Desciption**
+This diagram illustrates how users create and categorize their goals. 
+
+---
+
+
