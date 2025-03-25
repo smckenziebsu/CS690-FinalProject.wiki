@@ -26,7 +26,7 @@ This page presents the domain class diagram for the application, visualized with
 * Represents a task associated with a goal.
 * **Attributes:**
     * `Title` (string): Title of the task.
-    * `Progress` (float): Curent progress of the task.
+    * `Progress` (float): Current progress of the task.
     * `Status` (string): Current status of the task.
 
 **Points**
