@@ -16,3 +16,8 @@ This diagram illustrates the process of logging and monitoring system errors. It
 ---
 
 ### 2. Maintainability
+
+![Untitled (3)](https://github.com/user-attachments/assets/cc661180-66a5-4911-881e-32968a6d483c)
+
+**Description:**
+This diagram illustrates the process of maintaining and updating the application. It shows the steps involved in modifying, testing, and deploying updates.
