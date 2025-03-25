@@ -21,3 +21,14 @@ This diagram illustrates the process of logging and monitoring system errors. It
 
 **Description:**
 This diagram illustrates the process of maintaining and updating the application. It shows the steps involved in modifying, testing, and deploying updates.
+
+---
+
+### 3. Reliability & Availability
+
+![Untitled (4)](https://github.com/user-attachments/assets/954af993-2901-41d2-863a-c6a3f9190ebb)
+
+**Description:**
+This diagram illustrates how the system ensures reliability and availability for users. It shows the system's response to user access requests and its ability to maintain uptime.
+
+---
