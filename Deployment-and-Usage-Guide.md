@@ -55,3 +55,9 @@ This guide explains how to download, install, and run the Goal Tracking Applicat
 * **Completing Goals:**
     * Tap the checkbox or "Complete" button next to a goal to mark it as completed.
 
+
+### Navigation
+
+* **Main Screen:** Displays the list of your goals.
+* **Settings/Profile:** Access settings, account information, and preferences.
+* **Navigation Bar/Menu:** Use the navigation bar or menu to switch between different sections of the app.
