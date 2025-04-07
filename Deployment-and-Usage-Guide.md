@@ -28,3 +28,14 @@ This guide explains how to download, install, and run the Goal Tracking Applicat
 2.  **Search for the App:** Tap the search bar at the top and enter "Goal Tracking App".
 3.  **Find the App:** Locate the official "Goal Tracking App" from the search results.
 4.  **Install the App:** Tap the "Install" button.
+
+---
+
+## Using the Application
+
+### Initial Setup
+
+1.  **Open the App:** Tap the "Goal Tracking App" icon on your home screen or app drawer.
+2.  **Create an Account (Optional):** If the app offers account creation, follow the on-screen instructions to create an account. This allows you to sync data across devices.
+3.  **Start Using the App:** You will be taken to the main screen of the application.
+
