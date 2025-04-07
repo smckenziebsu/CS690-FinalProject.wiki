@@ -61,3 +61,20 @@ This guide explains how to download, install, and run the Goal Tracking Applicat
 * **Main Screen:** Displays the list of your goals.
 * **Settings/Profile:** Access settings, account information, and preferences.
 * **Navigation Bar/Menu:** Use the navigation bar or menu to switch between different sections of the app.
+
+---
+
+## Troubleshooting
+
+### Installation Issues
+
+* **Insufficient Storage:** Make sure you have enough free storage space on your device.
+* **Network Issues:** Ensure you have a stable internet connection.
+* **Compatibility Issues:** Verify that your device's operating system meets the app's requirements.
+
+### App Crashes
+
+* **Restart the App:** Close te app completely and reopen it.
+* **Restart Your Device:** Restart your phone or tablet.
+* **Update the App:** Check for app updates in the App Store or Play Store.
+* **Reinstall the App:** Uninstall and reinstall the app.
