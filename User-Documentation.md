@@ -45,3 +45,18 @@ This guide explains how to use the Goal Tracking Application's features.
     ```
 
 ---
+
+### 3. Display Goals
+
+* **Description:** This feature allows you to display a list of your current goals and their progress.
+* **How to Use:**
+    1.  Enter `3` and press Enter.
+    2.  The application will display a list of your goals, showing their titles and progress percentages.
+* **Example:**
+
+    ```
+    Your Goals Are:
+    - Read a book chapter (Progress: 50%)
+    ```
+
+---
