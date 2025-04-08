@@ -22,3 +22,24 @@ This guide explains how to use the Goal Tracking Application's features.
     Enter Goal Title: Read a book chapter
     Goal 'Read a book chapter' added.
     ```
+---
+
+### 2. Update Goal Progress
+
+* **Descripotion:** This feature allows you to update the progress of an existing goal.
+* **How to Use:**
+    1.  Enter `2` and press Enter.
+    2.  The application will display a list of your current goals with their corresponding numbers.
+    3.  Enter the number of the goal you want to update and press Enter.
+    4.  You will be prompted to enter the new progress percentage (0-100).
+    5.  Enter the progress percentage and press Enter.
+    6.  The application will confirm that the goal's progress has been updated.
+* **Example:**
+
+    ```
+    Please Select a Goal to Update:
+    1. Read a book chaptter
+    Enter goal number: 1
+    Enter new progress made (0-100): 50
+    Goal 'Read a book chapter' updated.
+    ```
