@@ -26,7 +26,7 @@ This guide explains how to use the Goal Tracking Application's features.
 
 ### 2. Update Goal Progress
 
-* **Descripotion:** This feature allows you to update the progress of an existing goal.
+* **Description:** This feature allows you to update the progress of an existing goal.
 * **How to Use:**
     1.  Enter `2` and press Enter.
     2.  The application will display a list of your current goals with their corresponding numbers.
@@ -43,3 +43,5 @@ This guide explains how to use the Goal Tracking Application's features.
     Enter new progress made (0-100): 50
     Goal 'Read a book chapter' updated.
     ```
+
+---
