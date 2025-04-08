@@ -60,3 +60,10 @@ This guide explains how to use the Goal Tracking Application's features.
     ```
 
 ---
+
+### 4. Exit
+
+* **Description:** This feature allows you to exit the application.
+* **How to Use:**
+    1.  Enter `4` and press Enter.
+    2.  The application will close.
