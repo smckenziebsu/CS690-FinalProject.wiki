@@ -8,59 +8,41 @@ This guide explains how to download, install, and run the Goal Tracking Applicat
 
 ## System Requirements
 
-* **Operating System:** Android & iOS
+* **Operating System:** Windows, macOS, or Linux
+* **.NET Runtime:** .NET 6.0 or later 
 
 ---
 
 ## Downloading the Application
 
-### iOS (Apple App Store)
+1.  **Go to the GitHub Releases Page:**
+    * Open your web browser and navigate to the releases page of the Goal Tracking Console Application on GitHub.
+2.  **Download the Release Package:**
+    * Find the latest release.
+    * Download the file.
+3.  **Extract the Files:**
+    * Once the download is complete, extract the contents of the `GoalTracking.Console.zip` file to a folder on your computer.
 
-1.  **Open the App Store:** Tap the App Store icon on your iPhone or iPad.
-2.  **Search for the App:** Tap the "Search" tab at the bottom and enter "Goal Tracking App" in the search bar.
-3.  **Find the App:** Locate the official "Goal Tracking App" from the search results.
-4.  **Download the App:** Tap the "Get" button and confirm the download using Face ID, Touch ID, or your Apple ID password.
-5.  **Install the App:** The app will automatically download and install on your device.
-
-### Android (Google Play Store)
-
-1.  **Open the Play Store:** Tap the Play Store icon on your Android device.
-2.  **Search for the App:** Tap the search bar at the top and enter "Goal Tracking App".
-3.  **Find the App:** Locate the official "Goal Tracking App" from the search results.
-4.  **Install the App:** Tap the "Install" button.
 
 ---
 
+## Running the Application
+
+1.  **Open the Terminal/Command Prompt:**
+    * **Windows:** Open the Command Prompt or PowerShell.
+    * **macOS/Linux:** Open the Terminal application.
+2.  **Navigate to the Application Folder:**
+    * Use the `cd` command to navigate to the folder where you extracted the application files.
+3.  **Run the Application:**
+    * Execute the application using the following command:
+
+        ```bash
+        dotnet GoalTracking.Console.dll
+        ```
+
 ## Using the Application
 
-### Initial Setup
-
-1.  **Open the App:** Tap the "Goal Tracking App" icon on your home screen or app drawer.
-2.  **Create an Account (Optional):** Follow the on-screen instructions to create an account. This allows you to sync data across devices.
-3.  **Start Using the App:** You will be taken to the main screen of the application.
-
-### Main Features
-
-* **Adding Goals:**
-    * Tap the "+" or "Add Goal" button.
-    * Enter the title and any optional details for your goal.
-    * Tap "Save" or "Add".
-* **Updating Goals:**
-    * Tap on a goal in your list.
-    * Edit the goal's title, progress, or other details.
-    * Tap "Save" or "Update".
-* **Viewing Goals:**
-    * Your goals will be displayed in a list on the main screen.
-    * Swipe or scroll to view all goals.
-* **Completing Goals:**
-    * Tap the checkbox or "Complete" button next to a goal to mark it as completed.
-
-
-### Navigation
-
-* **Main Screen:** Displays the list of your goals.
-* **Settings/Profile:** Access settings, account information, and preferences.
-* **Navigation Bar/Menu:** Use the navigation bar or menu to switch between different sections of the app.
+Once the application is running, you'll see the main menu. Please see User Documentation for More Help.
 
 ---
 
@@ -72,9 +54,3 @@ This guide explains how to download, install, and run the Goal Tracking Applicat
 * **Network Issues:** Ensure you have a stable internet connection.
 * **Compatibility Issues:** Verify that your device's operating system meets the app's requirements.
 
-### App Crashes
-
-* **Restart the App:** Close te app completely and reopen it.
-* **Restart Your Device:** Restart your phone or tablet.
-* **Update the App:** Check for app updates in the App Store or Play Store.
-* **Reinstall the App:** Uninstall and reinstall the app.
