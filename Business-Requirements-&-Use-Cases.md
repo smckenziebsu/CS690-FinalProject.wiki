@@ -112,14 +112,14 @@ The system should track the user’s progress toward their goals.
 
 ---
 
-## 7. **Goal Creation & Categorization**  
+## 7. **Goal Creation**  
 **Business Requirement (Functional):**  
-The system should allow users to create and categorize their goals easily and efficiently.  
+The system should allow users to create their goals easily and efficiently.  
 
 **Use Case:**  
 - **Actor:** User  
-- **Scenario:** As a user, I want to categorize my goals so that I can organize them and prioritize my tasks.  
-- **Outcome:** Goals can be created, categorized, and easily managed.  
+- **Scenario:** As a user, I want to create my goals easily.  
+- **Outcome:** Goals can be created easily managed.  
 
 **Related Issue:**  
 [Goal Creation & Categorization Issue #1](https://github.com/smckenziebsu/CS690-FinalProject/issues/1)
