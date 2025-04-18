@@ -61,9 +61,34 @@ This guide explains how to use the Goal Tracking Application's features.
 
 ---
 
-### 4. Exit
+### 4. Display Awards
+
+* **Description:** This feature allows you to see the awards you have earned based on the number of goals you have completed.
+* **How to Use:**
+    1.  Enter `4` and press Enter.
+    2.  The application will display the badge you have earned, if any, based on your completed goals.
+* **Award System:**
+    * Bronze Badge: Awarded for completing at least 1 goal.
+    * Silver Badge: Awarded for completing at least 3 goals.
+    * Gold Badge: Awarded for completing at least 5 goals.
+* **Example:**
+
+    ```
+    You have earned the Bronze badge!
+    ```
+
+    ```
+    You have earned the Gold badge!
+    ```
+
+    ```
+    You have not earned an award yet, keep going!
+    ```
+
+
+### 5. Exit
 
 * **Description:** This feature allows you to exit the application.
 * **How to Use:**
-    1.  Enter `4` and press Enter.
+    1.  Enter `5` and press Enter.
     2.  The application will close.
