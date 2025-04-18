@@ -60,7 +60,7 @@ This diagram illustrates how the system tracks user progress toward their goals.
 
 ---
 
-### 7. Goal Creation & Categorization
+### 7. Goal Creation
 
 ![Untitled (8)](https://github.com/user-attachments/assets/ae548dc7-1eb1-4b85-b79c-46dc6ba95150)
 
